@@ -1,0 +1,29 @@
+# Maven target folder
+target/
+
+# Firebase key (keep it private!)
+superx/src/main/resources/firebase-key.json
+
+# Mac system files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Java
+*.class
+*.log
+
+# Backup files
+*~
+
+# IntelliJ IDEA / Eclipse (in case used)
+*.iml
+.idea/
+.project
+.classpath
+.settings/
+
+# Build output
+out/
+
